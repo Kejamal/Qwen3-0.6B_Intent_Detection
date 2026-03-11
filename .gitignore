@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local tooling
+.vscode/
+
+# Training outputs and logs
+outputs/
+swanlog/
+artifacts/
+
+# Local model weights
+Qwen/

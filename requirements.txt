@@ -1,0 +1,13 @@
+torch==2.10.0
+transformers==4.57.6
+peft==0.13.2
+datasets==2.21.0
+accelerate==0.34.2
+scikit-learn==1.5.2
+numpy==1.26.4
+scipy==1.13.1
+sentencepiece==0.2.0
+safetensors==0.4.5
+tqdm==4.66.5
+modelscope==1.19.2
+swanlab==0.4.6
